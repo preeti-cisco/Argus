@@ -1,0 +1,38 @@
+environments:
+  test:
+    base_url: "https://queryservice.test.iroh.site/api/v1"
+    intake_url: "https://findings.test.iroh.site/api/v1"
+    token_url: "https://visibility.test.iroh.site/iroh/oauth2/token"
+    client_id: "client-8fed6df9-51fd-4f2b-a78a-ea63be146194"
+    client_secret: "Lk8ilHrO7uWhWbJGwoDzz5aNIyq7ztQqWiy2uPfH4yO-oLnAHOJiEg"
+    orgs:
+        org1:
+            client_id: "client-8fed6df9-51fd-4f2b-a78a-ea63be146194"
+            client_secret: "Lk8ilHrO7uWhWbJGwoDzz5aNIyq7ztQqWiy2uPfH4yO-oLnAHOJiEg"
+
+  int:
+    base_url: "https://queryservice.int.iroh.site/api/v1"
+    dev1_url: "https://findings.sxo-dev1.ao-local.com/api/v1"
+    intake_url: "https://findings.int.iroh.site/api/v1"
+    token_url: "https://visibility.int.iroh.site/iroh/oauth2/token"
+    client_id: "client-e222d871-54cc-443d-97ea-ae26424c5022"
+    client_secret: "m89VQO6vC7gH7XYtjaOWyYSfjs3xN5FI9NzesDtKbWvV5XQ9crsxjg"
+    orgs:
+      org1:
+        client_id: "client-e222d871-54cc-443d-97ea-ae26424c5022"
+        client_secret: "m89VQO6vC7gH7XYtjaOWyYSfjs3xN5FI9NzesDtKbWvV5XQ9crsxjg"
+      org2:
+        client_id: "client-641be583-f9bf-4e46-8365-753b04c23189"
+        client_secret: "8-3vWfhiKYM8nA2H_0CWRY_1lr3aso_fGymeCbHTL8nZwRcvM6O_-A"
+      org3:
+        client_id: "client-7dec3bf2-8d3b-4b8f-b1ab-12a74cde2c50"
+        client_secret: "LIK0qDScdJoOmX78X1AG0LsASG-q3tIFHTcC3ciOtZpsMQsXXt_zJQ"
+      org4:
+        client_id: "client-f75e4424-2116-4ffb-8180-b6cdd7599b7b"
+        client_secret: "n2sYv0fNbZl4aq_DRWA7EQHyktctascqxL2HpPFOOHMjQ714rclmPQ"
+      org5:
+        client_id: "client-da7e3b4d-c159-4fa9-8d1e-d615920e3985"
+        client_secret: "VX0FGuH3k8mb1b8G-JafcsOc_7TJONylEalT1-DQ23XMlkB5Inls4g"
+
+
+  prod-us:

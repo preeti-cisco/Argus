@@ -1,0 +1,251 @@
+{
+    "count": 2,
+    "end_time": 1747325505127,
+    "events": [
+      {
+        "action": "Unknown",
+        "action_id": 0,
+        "activity_id": 1,
+        "activity_name": "Create",
+        "actor": {
+          "process": {
+            "cmd_line": "C:\\Users\\e2e_ig_tc1\\AppData\\Roaming\\fake-powershell.exe  -c \"Invoke-WebRequest -UseBasicParsing -URI https://link.testfile.org/15MB\"",
+            "created_time": 1747325504000,
+            "file": {
+              "hashes": [
+                {
+                  "algorithm": "SHA-256",
+                  "algorithm_id": 3,
+                  "value": "75f490d70f821afbbbb28d8ae45fa712c0ef39f73832af5ff0df284beb22a9fc"
+                },
+                {
+                  "algorithm": "MD5",
+                  "algorithm_id": 1,
+                  "value": "bd542c1197f3b5217b5c5b5c4a25bd0c"
+                }
+              ],
+              "name": "fake-powershell.exe",
+              "path": "\\Device\\HarddiskVolume3\\Users\\e2e_ig_tc1\\AppData\\Roaming\\fake-powershell.exe",
+              "type": "Regular File",
+              "type_id": 1
+            },
+            "name": "fake-powershell.exe",
+            "parent_process": {
+              "cmd_line": "\"c:\\windows\\system32\\cmd.exe\" /c \"C:/Users/e2e_ig_tc1/Desktop/ig_cs_tc1.bat > C:/Users/e2e_ig_tc1/Desktop/output_data_gen.txt\"",
+              "created_time": 1747327482000,
+              "file": {
+                "hashes": [
+                  {
+                    "algorithm": "SHA-256",
+                    "algorithm_id": 3,
+                    "value": "83c991bf32bbc3546eb62f45f9b3fd35abbf5bbb7e57ef8ea298822bfd4788ab"
+                  },
+                  {
+                    "algorithm": "MD5",
+                    "algorithm_id": 1,
+                    "value": "e86a8609fea011c240950f5369d12714"
+                  }
+                ],
+                "name": "cmd.exe",
+                "path": "\\Device\\HarddiskVolume3\\Windows\\System32\\cmd.exe",
+                "type": "Regular File",
+                "type_id": 1
+              },
+              "name": "cmd.exe",
+              "pid": 2260,
+              "uid": "pid:0da3f71049e547ca93a0b05bd96c9e11:268705175787",
+              "user": {
+                "name": "e2e_ig_tc1",
+                "type": "Unknown",
+                "type_id": 0,
+                "uid": "S-1-5-21-2369357460-3069516529-2006655796-1002"
+              }
+            },
+            "pid": 2536,
+            "uid": "pid:0da3f71049e547ca93a0b05bd96c9e11:268709679619",
+            "user": {
+              "name": "e2e_ig_tc1",
+              "type": "Unknown",
+              "type_id": 0,
+              "uid": "S-1-5-21-2369357460-3069516529-2006655796-1002"
+            }
+          }
+        },
+        "attacks": [
+          {
+            "tactics": [
+              {
+                "name": "Execution",
+                "uid": "TA0002"
+              }
+            ],
+            "technique": {
+              "name": "Command and Scripting Interpreter: PowerShell",
+              "uid": "T1059.001"
+            },
+            "version": "ATT&CK v14.1"
+          }
+        ],
+        "category_name": "Findings",
+        "category_uid": 2,
+        "class_name": "Detection Finding",
+        "class_uid": 2004,
+        "confidence": "High",
+        "confidence_id": 3,
+        "confidence_score": 80,
+        "device": {
+          "first_seen_time": 1733945433000,
+          "hostname": "E2E-WIN11-IG-CS",
+          "ip": "10.0.34.12",
+          "last_seen_time": 1747328963000,
+          "mac": "00:50:56:a9:6d:2d",
+          "os": {
+            "name": "Windows",
+            "type": "Windows",
+            "type_id": 100,
+            "version": "Windows 11"
+          },
+          "type": "Workstation",
+          "type_id": 99,
+          "uid": "0da3f71049e547ca93a0b05bd96c9e11"
+        },
+        "disposition": "Unknown",
+        "disposition_id": 0,
+        "dispositions": [
+          {
+            "disposition": "Unknown",
+            "disposition_id": 0
+          }
+        ],
+        "finding_info": {
+          "created_time": 1747325566790,
+          "desc": "A process appears to be suspiciously executing code via Powershell. Investigate the command line and process tree.",
+          "modified_time": 1747329106801,
+          "related_analytics": [
+            {
+              "name": "PowershellExecution",
+              "type": "Unknown",
+              "type_id": 0,
+              "uid": "crowdstrike-edr:falcon:10320"
+            }
+          ],
+          "related_events": [
+            {
+              "observables": [],
+              "type_uid": 400100,
+              "uid": "93c986d4-838b-4435-8acf-aac64f95c80b"
+            }
+          ],
+          "src_url": "https://falcon.us-2.crowdstrike.com/activity-v2/detections/d6172a71c2c446b191857488f2cbc2b5:ind:0da3f71049e547ca93a0b05bd96c9e11:268709679619-10320-3189776?_cid=g0400025m7duq3szfwzebygjcmq3iiq4",
+          "title": "PowershellExecution",
+          "types": [
+            "Endpoint"
+          ],
+          "uid": "d6172a71c2c446b191857488f2cbc2b5:ind:0da3f71049e547ca93a0b05bd96c9e11:268709679619-10320-3189776"
+        },
+        "metadata": {
+          "cisco_xdr": {
+            "feature": {
+              "name": "PowershellExecution",
+              "uid": "crowdstrike-edr:falcon:10320"
+            }
+          },
+          "correlation_uid": "d6172a71c2c446b191857488f2cbc2b5:ind:0da3f71049e547ca93a0b05bd96c9e11:268709679619-10320-3189776",
+          "extensions": [
+            {
+              "name": "cisco",
+              "uid": "9",
+              "version": "2.3.0"
+            }
+          ],
+          "labels": [
+            "regular-finding"
+          ],
+          "product": {
+            "name": "CrowdStrike Falcon",
+            "uid": "1",
+            "vendor_name": "CrowdStrike"
+          },
+          "profiles": [
+            "host",
+            "security_control"
+          ],
+          "tenant_uid": "2977a5d9-8684-4fc7-a822-429b26a29cad",
+          "uid": "d6172a71c2c446b191857488f2cbc2b5:ind:0da3f71049e547ca93a0b05bd96c9e11:268709679619-10320-3189776",
+          "version": "1.4.0"
+        },
+        "observables": [],
+        "severity": "High",
+        "severity_id": 4,
+        "status": "New",
+        "status_id": 1,
+        "time": 1747325505127,
+        "type_name": "Detection Finding: Create",
+        "type_uid": 200401,
+        "unmapped": {
+          "aggregate_id": "aggind:0da3f71049e547ca93a0b05bd96c9e11:94492263740",
+          "cid": "d6172a71c2c446b191857488f2cbc2b5",
+          "detection_id": "d6172a71c2c446b191857488f2cbc2b5:ind:0da3f71049e547ca93a0b05bd96c9e11:268709679619-10320-3189776",
+          "detection_severity": 70,
+          "finding_create_time": 1747329252000,
+          "objective": "Follow Through",
+          "raw_event_create_time": 1747329252000
+        },
+        "xdr_load_time": 1747329252000,
+        "xdr_receive_time": 1747329252000,
+        "xdr_tenant_uid": "2977a5d9-8684-4fc7-a822-429b26a29cad"
+      },
+      {
+        "action": "Unknown",
+        "action_id": 0,
+        "activity_id": 0,
+        "activity_name": "Unknown",
+        "category_name": "Network Activity",
+        "category_uid": 4,
+        "class_name": "Network Activity",
+        "class_uid": 4001,
+        "connection_info": {
+          "direction": "Unknown",
+          "direction_id": 0,
+          "protocol_name": "tcp",
+          "protocol_num": 6,
+          "protocol_ver_id": 6
+        },
+        "dst_endpoint": {
+          "ip": "2606:4700:3030:0:0:0:6815:7001",
+          "port": 443
+        },
+        "metadata": {
+          "extensions": [
+            {
+              "name": "cisco",
+              "uid": "9",
+              "version": "2.3.0"
+            }
+          ],
+          "product": {
+            "name": "CrowdStrike Falcon",
+            "uid": "1",
+            "vendor_name": "CrowdStrike"
+          },
+          "profiles": [
+            "host",
+            "security_control"
+          ],
+          "uid": "93c986d4-838b-4435-8acf-aac64f95c80b",
+          "version": "1.4.0"
+        },
+        "severity": "Unknown",
+        "severity_id": 0,
+        "src_endpoint": {
+          "ip": "2001:420:2854:2014:7df5:bdd9:3bd9:44e0",
+          "port": 64905
+        },
+        "time": 1747325505127,
+        "type_name": "Network Activity: Unknown",
+        "type_uid": 400100,
+        "xdr_tenant_uid": "2977a5d9-8684-4fc7-a822-429b26a29cad"
+      }
+    ],
+    "start_time": 1747325505127
+  }

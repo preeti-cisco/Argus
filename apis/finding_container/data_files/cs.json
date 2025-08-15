@@ -1,0 +1,206 @@
+{
+    "count": 1,
+    "end_time": 1747246527275,
+    "events": [
+      {
+        "action": "Unknown",
+        "action_id": 0,
+        "activity_id": 1,
+        "activity_name": "Create",
+
+        "attacks": [
+          {
+            "tactics": [
+              {
+                "name": "Credential Access",
+                "uid": "TA0006"
+              }
+            ],
+            "technique": {
+              "name": "OS Credential Dumping",
+              "uid": "T1003"
+            },
+            "version": "ATT&CK v14.1"
+          }
+        ],
+        "category_name": "Findings",
+        "category_uid": 2,
+        "class_name": "Detection Finding",
+        "class_uid": 2004,
+        "confidence": "High",
+        "confidence_id": 3,
+        "confidence_score": 80,
+        "device": {
+          "domain": "iroh.acme.test",
+          "first_seen_time": 1738977979000,
+          "hostname": "DESKTOP-8BMA1IE",
+          "ip": "192.168.106.102",
+          "last_seen_time": 1747245283000,
+          "mac": "00:50:56:a9:a7:e1",
+          "os": {
+            "name": "Windows",
+            "type": "Windows",
+            "type_id": 100,
+            "version": "Windows 11"
+          },
+          "type": "Workstation",
+          "type_id": 99,
+          "uid": "beee6c735c8943b19625f810e357d7b5"
+        },
+        "disposition": "Unknown",
+        "disposition_id": 0,
+        "dispositions": [
+          {
+            "disposition": "Unknown",
+            "disposition_id": 0
+          }
+        ],
+        "finding_info": {
+          "created_time": 1747246589194,
+          "desc": "A process saved the Security Account Manager SAM or SYSTEM hive to disk. If this is unexpected, it likely indicates credential theft. Investigate the process tree.",
+          "modified_time": 1747246829202,
+          "related_analytics": [
+            {
+              "name": "HiveCredTheft",
+              "type": "Unknown",
+              "type_id": 0,
+              "uid": "crowdstrike-edr:falcon:10117"
+            }
+          ],
+          "related_events": [],
+          "src_url": "https://falcon.us-2.crowdstrike.com/activity-v2/detections/d6172a71c2c446b191857488f2cbc2b5:ind:beee6c735c8943b19625f810e357d7b5:365586005298-10117-1406480?_cid=g0400025m7duq3szfwzebygjcmq3iiq4",
+          "title": "HiveCredTheft",
+          "types": [
+            "Endpoint"
+          ],
+          "uid": "d6172a71c2c446b191857488f2cbc2b5:ind:beee6c735c8943b19625f810e357d7b5:365586005298-10117-1406480"
+        },
+        "metadata": {
+          "cisco_xdr": {
+            "feature": {
+              "name": "HiveCredTheft",
+              "uid": "crowdstrike-edr:falcon:10117"
+            }
+          },
+          "correlation_uid": "d6172a71c2c446b191857488f2cbc2b5:ind:beee6c735c8943b19625f810e357d7b5:365586005298-10117-1406480",
+          "extensions": [
+            {
+              "name": "cisco",
+              "uid": "991",
+              "version": "2.3.0"
+            }
+          ],
+          "labels": [
+            "regular-finding"
+          ],
+          "product": {
+            "name": "CrowdStrike Falcon",
+            "uid": "1",
+            "vendor_name": "CrowdStrike"
+          },
+          "profiles": [
+            "host",
+            "security_control"
+          ],
+          "tenant_uid": "2977a5d9-8684-4fc7-a822-429b26a29cad",
+          "uid": "d6172a71c2c446b191857488f2cbc2b5:ind:beee6c735c8943b19625f810e357d7b5:365586005298-10117-1406480",
+          "version": "1.4.0"
+        },
+        "observables": [],
+        "severity": "Critical",
+        "severity_id": 5,
+        "status": "New",
+        "status_id": 1,
+        "time": 1747246527275,
+        "type_name": "Detection Finding: Create",
+        "type_uid": 200401,
+        "unmapped": {
+          "aggregate_id": "aggind:beee6c735c8943b19625f810e357d7b5:73019115371",
+          "cid": "d6172a71c2c446b191857488f2cbc2b5",
+          "detection_id": "d6172a71c2c446b191857488f2cbc2b5:ind:beee6c735c8943b19625f810e357d7b5:365586005298-10117-1406480",
+          "detection_severity": 90,
+          "finding_create_time": 1747247051000,
+          "objective": "Gain Access",
+          "observables_enriched_reputations": [
+            {
+              "observable_algorithm_id": 3,
+              "observable_name": "actor.process.file.hashes[].value",
+              "observable_reduced_reputation_score": "Safe",
+              "observable_reduced_reputation_score_id": 2,
+              "observable_reputation_per_provider": [
+                {
+                  "end_time": "2525-01-01T00:00:00.000Z",
+                  "provider": "Cisco XDR Global Threat Intelligence",
+                  "reputation_score": "Safe",
+                  "reputation_score_id": 2,
+                  "start_time": "2024-10-01T01:04:01.045Z"
+                }
+              ],
+              "observable_type": "File Hash",
+              "observable_type_id": 8,
+              "observable_value": "411ae446fe37b30c0727888c7fa5e88994a46dafd41aa5b3b06c9e884549afde"
+            },
+            {
+              "observable_algorithm_id": 1,
+              "observable_name": "actor.process.file.hashes[].value",
+              "observable_reduced_reputation_score": "Safe",
+              "observable_reduced_reputation_score_id": 2,
+              "observable_reputation_per_provider": [
+                {
+                  "end_time": "2525-01-01T00:00:00.000Z",
+                  "provider": "Cisco XDR Global Threat Intelligence",
+                  "reputation_score": "Safe",
+                  "reputation_score_id": 2,
+                  "start_time": "2024-10-01T01:04:01.046Z"
+                }
+              ],
+              "observable_type": "File Hash",
+              "observable_type_id": 8,
+              "observable_value": "cdb58d0bcabe76afc60428f364834463"
+            },
+            {
+              "observable_algorithm_id": 3,
+              "observable_name": "actor.process.parent_process.file.hashes[].value",
+              "observable_reduced_reputation_score": "Safe",
+              "observable_reduced_reputation_score_id": 2,
+              "observable_reputation_per_provider": [
+                {
+                  "end_time": "2525-01-01T00:00:00.000Z",
+                  "provider": "Cisco XDR Global Threat Intelligence",
+                  "reputation_score": "Safe",
+                  "reputation_score_id": 2,
+                  "start_time": "2024-10-06T07:03:51.869Z"
+                }
+              ],
+              "observable_type": "File Hash",
+              "observable_type_id": 8,
+              "observable_value": "3f6aa206177bebb29fc534c587a246e0f395941640f3f266c80743af95a02150"
+            },
+            {
+              "observable_algorithm_id": 1,
+              "observable_name": "actor.process.parent_process.file.hashes[].value",
+              "observable_reduced_reputation_score": "Safe",
+              "observable_reduced_reputation_score_id": 2,
+              "observable_reputation_per_provider": [
+                {
+                  "end_time": "2525-01-01T00:00:00.000Z",
+                  "provider": "Cisco XDR Global Threat Intelligence",
+                  "reputation_score": "Safe",
+                  "reputation_score_id": 2,
+                  "start_time": "2024-10-06T07:03:51.854Z"
+                }
+              ],
+              "observable_type": "File Hash",
+              "observable_type_id": 8,
+              "observable_value": "428cec6b0034e0f183eb5bae887be480"
+            }
+          ],
+          "raw_event_create_time": 1747247051000
+        },
+        "xdr_load_time": 1747247051000,
+        "xdr_receive_time": 1747247051000,
+        "xdr_tenant_uid": "2977a5d9-8684-4fc7-a822-429b26a29cad"
+      }
+    ],
+    "start_time": 1747246527275
+  }
